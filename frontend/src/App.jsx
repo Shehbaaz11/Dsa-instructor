@@ -57,7 +57,7 @@ export default function App() {
 
     try {
       // Call backend API
-      const res = await axios.post("/api/chat", { message: input });
+      const res = await axios.post("https://dsa-instructor-vyhp.onrender.com/api/chat", { message: input });
       console.log(res);
       const reply = res.data.reply;
 
