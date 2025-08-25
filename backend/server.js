@@ -2,10 +2,18 @@ import express from "express";
 import bodyParser from "body-parser";
 import dotenv from "dotenv";
 import { GoogleGenerativeAI } from "@google/generative-ai";
+import cors from 'cors'
 
 dotenv.config();
 
 const app = express();
+
+app.use(cors({
+  origin: "https://dsa-instructor-3.onrender.com",
+  methods: ["GET", "POST"],
+  allowedHeaders: ["Content-Type"],
+}));
+
 app.use(bodyParser.json());// 
 
 
